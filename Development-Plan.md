@@ -45,4 +45,4 @@ Iteration | Milestone
 * Github for source code repository, issue tracking, and automatic testing.
 * Github Wiki for project documents.
 * Github Project for backlog, task planning, and task boards iteration work management.
-* VScode for coding.
+* `VScode` for coding.
