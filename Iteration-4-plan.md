@@ -1,5 +1,5 @@
 ## Goal
-KU Poll with necessary functionality which others can install and run.
+KU Polls with necessary functionality which others can install and run.
 
 ## Features
 1. A choice that was voted by one user will stay checked.
